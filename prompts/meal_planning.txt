@@ -1,0 +1,2 @@
+Suggest 3 related recipes that make sense alongside this dish.
+Keep suggestions plausible for a recipe app and not brand-specific.

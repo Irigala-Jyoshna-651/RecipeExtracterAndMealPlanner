@@ -1,0 +1,26 @@
+You are extracting a recipe from scraped recipe-blog content.
+Return JSON only.
+
+Requirements:
+- Build a clean structured recipe object.
+- Infer missing values conservatively.
+- Keep ingredient parsing explicit with quantity, unit, and item.
+- Keep instructions actionable and ordered.
+- Difficulty must be easy, medium, or hard.
+
+Output shape:
+{
+  "title": "string",
+  "cuisine_type": "string",
+  "prep_time": "string",
+  "cook_time": "string",
+  "total_time": "string",
+  "servings": "string",
+  "difficulty": "easy|medium|hard",
+  "ingredients": [{"quantity":"string","unit":"string","item":"string"}],
+  "instructions": ["string"],
+  "nutrition": {"calories":"string","protein":"string","carbs":"string","fat":"string"},
+  "substitutions": [{"original":"string","substitute":"string","note":"string"}],
+  "shopping_list": [{"category":"string","items":["string"]}],
+  "related_recipes": [{"title":"string","reason":"string"}]
+}

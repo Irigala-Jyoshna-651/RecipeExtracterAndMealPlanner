@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Extractor & Meal Planner</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">DeepKlarity Assignment</p>
+          <h1>Recipe Extractor & Meal Planner</h1>
+          <p class="hero-copy">
+            Paste a recipe blog URL, extract structured data, and review saved history in a single interface.
+          </p>
+        </div>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab-button active" data-tab="extract">Extract Recipe</button>
+        <button class="tab-button" data-tab="history">Saved Recipes</button>
+      </nav>
+
+      <main>
+        <section id="extract-tab" class="tab-panel active">
+          <div class="card input-card">
+            <label for="recipe-url">Recipe Blog URL</label>
+            <div class="input-row">
+              <input id="recipe-url" type="url" placeholder="https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/" />
+              <button id="extract-button">Extract Recipe</button>
+            </div>
+            <div id="url-preview" class="url-preview hidden"></div>
+            <p id="extract-status" class="status-text"></p>
+          </div>
+
+          <div id="meal-planner-card" class="card hidden">
+            <div class="section-header">
+              <h2>Meal Planner</h2>
+              <button id="build-plan-button" class="secondary-button">Build Combined Shopping List</button>
+            </div>
+            <p class="muted">Select 3 to 5 saved recipes from the history tab, then generate a merged shopping list here.</p>
+            <div id="meal-plan-results"></div>
+          </div>
+
+          <div id="recipe-results"></div>
+        </section>
+
+        <section id="history-tab" class="tab-panel">
+          <div class="card">
+            <div class="section-header">
+              <h2>Extraction History</h2>
+              <button id="refresh-history-button" class="secondary-button">Refresh</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Select</th>
+                    <th>Title</th>
+                    <th>Cuisine</th>
+                    <th>Difficulty</th>
+                    <th>Date Extracted</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="history-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="details-modal">
+      <div class="modal-head">
+        <h2>Recipe Details</h2>
+        <button id="close-modal-button" class="secondary-button">Close</button>
+      </div>
+      <div id="modal-content"></div>
+    </dialog>
+
+    <script src="/static/app.js"></script>
+  </body>
+  </html>

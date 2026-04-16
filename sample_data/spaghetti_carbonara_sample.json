@@ -1,0 +1,47 @@
+{
+  "url": "https://www.simplyrecipes.com/recipes/spaghetti_alla_carbonara/",
+  "recipe": {
+    "title": "Spaghetti alla Carbonara",
+    "cuisine_type": "Italian",
+    "prep_time": "15 minutes",
+    "cook_time": "20 minutes",
+    "total_time": "35 minutes",
+    "servings": "4 servings",
+    "difficulty": "medium",
+    "ingredients": [
+      { "quantity": "12", "unit": "oz", "item": "spaghetti" },
+      { "quantity": "4", "unit": "oz", "item": "guanciale or pancetta" },
+      { "quantity": "2", "unit": "", "item": "eggs" },
+      { "quantity": "1", "unit": "cup", "item": "pecorino romano cheese" },
+      { "quantity": "1", "unit": "tsp", "item": "black pepper" }
+    ],
+    "instructions": [
+      "Cook spaghetti in salted water until al dente.",
+      "Render the guanciale or pancetta until crisp.",
+      "Whisk eggs with cheese and pepper.",
+      "Toss hot pasta with the pork and remove from direct heat.",
+      "Stir in the egg mixture with pasta water until glossy and creamy."
+    ],
+    "nutrition": {
+      "calories": "640 kcal",
+      "protein": "28 g",
+      "carbs": "58 g",
+      "fat": "31 g"
+    },
+    "substitutions": [
+      { "original": "guanciale", "substitute": "pancetta", "note": "Closest accessible alternative." },
+      { "original": "pecorino romano", "substitute": "parmesan", "note": "Slightly milder flavor." },
+      { "original": "spaghetti", "substitute": "bucatini", "note": "Traditional long pasta alternative." }
+    ],
+    "shopping_list": [
+      { "category": "Pantry", "items": ["spaghetti", "black pepper", "salt"] },
+      { "category": "Protein", "items": ["guanciale or pancetta", "eggs"] },
+      { "category": "Dairy", "items": ["pecorino romano cheese"] }
+    ],
+    "related_recipes": [
+      { "title": "Cacio e Pepe", "reason": "Similar Roman pasta profile." },
+      { "title": "Amatriciana", "reason": "Uses overlapping Italian pantry ingredients." },
+      { "title": "Garlic Bread", "reason": "A familiar side for pasta night." }
+    ]
+  }
+}

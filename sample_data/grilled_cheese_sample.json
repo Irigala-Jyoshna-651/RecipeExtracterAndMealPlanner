@@ -1,0 +1,42 @@
+{
+  "url": "https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/",
+  "recipe": {
+    "title": "Grilled Cheese Sandwich",
+    "cuisine_type": "American",
+    "prep_time": "5 minutes",
+    "cook_time": "10 minutes",
+    "total_time": "15 minutes",
+    "servings": "1 sandwich",
+    "difficulty": "easy",
+    "ingredients": [
+      { "quantity": "2", "unit": "slices", "item": "white bread" },
+      { "quantity": "2", "unit": "slices", "item": "cheddar cheese" },
+      { "quantity": "1", "unit": "tbsp", "item": "butter" }
+    ],
+    "instructions": [
+      "Butter one side of each bread slice.",
+      "Place cheese between the slices with the buttered sides facing out.",
+      "Cook in a skillet until golden brown on both sides and the cheese melts."
+    ],
+    "nutrition": {
+      "calories": "420 kcal",
+      "protein": "15 g",
+      "carbs": "28 g",
+      "fat": "27 g"
+    },
+    "substitutions": [
+      { "original": "butter", "substitute": "olive oil", "note": "Lighter pan-grilling option." },
+      { "original": "cheddar cheese", "substitute": "mozzarella", "note": "Milder melt." },
+      { "original": "white bread", "substitute": "sourdough", "note": "Adds tangy flavor and crunch." }
+    ],
+    "shopping_list": [
+      { "category": "Dairy", "items": ["cheddar cheese", "butter"] },
+      { "category": "Pantry", "items": ["white bread"] }
+    ],
+    "related_recipes": [
+      { "title": "Tomato Soup", "reason": "Classic pairing for grilled cheese." },
+      { "title": "Ham and Cheese Toastie", "reason": "Adds protein with a similar method." },
+      { "title": "Avocado Melt", "reason": "Vegetarian variation with creamy texture." }
+    ]
+  }
+}

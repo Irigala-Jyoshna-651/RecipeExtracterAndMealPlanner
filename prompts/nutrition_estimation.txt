@@ -1,0 +1,3 @@
+Estimate nutrition carefully using typical serving sizes and common ingredient macros.
+Avoid false precision.
+Return practical values like "420 kcal" or "18 g".

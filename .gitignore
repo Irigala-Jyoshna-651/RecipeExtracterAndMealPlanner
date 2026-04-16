@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+recipe_planner.db
+.browser-profile/
+.browser-profile-*/
+.profile-*/
+.retry-*/
+.cap-*/
+.selenium-profile/

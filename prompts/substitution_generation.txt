@@ -1,0 +1,2 @@
+Generate exactly 3 practical ingredient substitutions.
+Prefer swaps that preserve the dish's flavor, texture, or dietary flexibility.
